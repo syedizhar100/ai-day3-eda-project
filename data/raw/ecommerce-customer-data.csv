@@ -1,0 +1,13 @@
+Customer_ID,Age,Income,Purchase_Amount,Number_of_Purchases,Customer_Lifetime_Value,Target_Category,Post_Purchase_Feedback
+1001,34,45000,120.5,5,1500,Medium Value,4.5
+1002,23,28000,45.0,2,400,Low Value,3.2
+1003,45,85000,450.0,12,5200,High Value,4.8
+1004,52,95000,600.0,15,7800,High Value,4.9
+1005,29,32000,80.0,3,650,Low Value,3.8
+1006,41,62000,210.0,7,2900,Medium Value,4.1
+1007,38,58000,190.0,6,2400,Medium Value,4.0
+1008,22,18000,30.0,1,200,Low Value,2.5
+1009,50,110000,850.0,20,12000,High Value,5.0
+1010,31,41000,110.0,4,1300,Medium Value,3.9
+1011,27,35000,95.0,3,800,Low Value,3.6
+1012,48,78000,380.0,10,4600,High Value,4.7
